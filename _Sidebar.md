@@ -1,1 +1,1 @@
-If images don't load here, they can be seen on the sprint2.md in our master branch of the repository
+If images don't load here, they can be seen on the sprint1DesignDocument.md, or sprint2.md in our master branch of the repository
