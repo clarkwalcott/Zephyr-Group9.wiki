@@ -76,3 +76,12 @@ Languages/Specifying who is doing what
 		- All of us will be contributing to this gap, for this is the soul of our project build
 	- Gap 2: None of us have done connections between Zephyr and a server
 		- Again this is all of us contributing
+
+## Current difficulties:
+### Command line difficulties
+- zephyr is harder to install on a virtual linux environment. Currently problems with cmake are causing crashes.
+- Some standard C commands do not work properly (possibly due to it trying to simulate a specific board?), like the input-output commands. It is hard to do any kind of file io. Possibly there is a way to make it work in a linux environment. This made our initial plan, to save data to a file and then run code in another language on top of it, impractical.
+
+### Zephyr artificial boards
+- 96_ArgonKey should be able to pick up sounds. However, after building and running ninja run on Zephyr's microphone sample code designed for this board, it outputs: "Emulation/Simulation not supported with this board". It would be nice to have this up and running for the children's use case. 
+- There seem to be a number of features that only work on linux (possibly including the fake boards), so an attempt was made to get a linux virtual environment up and running. As much troubleshooting is need for the linux system up and running as for getting the mac up and (somewhat) running.
