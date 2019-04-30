@@ -35,3 +35,6 @@ There are several networking tips, found here:
 <https://docs.zephyrproject.org/latest/subsystems/networking/qemu_setup.html>
 
 Both sides that are communicating have to be set up before an communication can occur. Direct communication with website does not seem to be possible. This means that you need a linux operating system (or virtual operating system) and have to follow the steps in the zephyr website.
+
+For mac, some modifications are necessary to go online:
+<https://apple.stackexchange.com/questions/192089/how-can-i-setup-my-mac-os-x-yosemite-as-an-internet-gateway>
