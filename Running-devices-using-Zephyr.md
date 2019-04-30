@@ -20,11 +20,18 @@ In project folder type:
 
 > ninja
 
-The virtual boards I use only work for a few boards. Other methods of getting virtual boards may work better.
+To leave the virtual board type:
+
+> control a
+
+> x
+
+
+The virtual boards I use only work for a few boards. Other methods of getting virtual boards may work better, and may work differently.
 
 ##Networking
 
 There are several networking tips, found here:
 <https://docs.zephyrproject.org/latest/subsystems/networking/qemu_setup.html>
 
-Both sides that are communicating have to be set up before an communication can occur. Direct communication with website does not seem to be possible.
+Both sides that are communicating have to be set up before an communication can occur. Direct communication with website does not seem to be possible. This means that you need a linux operating system (or virtual operating system) and have to follow the steps in the zephyr website.
